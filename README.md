@@ -8,13 +8,13 @@
 I'm **Ansh Gupta**, an aspiring SOC analyst from Chandigarh, India. I build tools that detect threats and explain their decisions, and I train students in ethical hacking. There's a three-stage CTF hidden in this profile. Look at the yellow lights on the floor, then open the logs.
 
 <p align="center">
-  <a href="https://github.com/anshgupta8381-jpg/agentguard-testbed"><img src="./assets/agentguard.svg" width="32%" alt="AgentGuard, an LLM agent security testbed: 100 attacks, 10 defences"></a>
-  <a href="https://github.com/anshgupta8381-jpg/Network-Intrusion-Detection-System"><img src="./assets/nids.svg" width="32%" alt="Network Intrusion Detection System: 94.72% accuracy on CICIDS2017, 2.8M+ flows"></a>
-  <a href="https://github.com/anshgupta8381-jpg/malware-xai"><img src="./assets/threatlens.svg" width="32%" alt="ThreatLens XAI, an explainable static malware classifier: 98.45% accuracy, 4 classes"></a>
+  <a href="https://github.com/anshgupta8381-jpg/agentguard-testbed"><img src="./assets/agentguard-rack.svg" width="32%" alt="AgentGuard, an LLM agent security testbed: 100 attacks, 10 defences"></a>
+  <a href="https://github.com/anshgupta8381-jpg/Network-Intrusion-Detection-System"><img src="./assets/nids-rack.svg" width="32%" alt="Network Intrusion Detection System: 94.72% accuracy on CICIDS2017, 2.8M+ flows"></a>
+  <a href="https://github.com/anshgupta8381-jpg/malware-xai"><img src="./assets/threatlens-rack.svg" width="32%" alt="ThreatLens XAI, an explainable static malware classifier: 98.45% accuracy, 4 classes"></a>
 </p>
 
 <details>
-<summary><img src="./assets/ctf.svg" width="92%" align="middle" alt="Night Shift, a three-stage CTF. Open the logs."></summary>
+<summary><img src="./assets/night-shift.svg" width="92%" align="middle" alt="Night Shift, a three-stage CTF. Open the logs."></summary>
 
 **NIGHT SHIFT** &nbsp; A server just turned red. Find out who did it before your shift ends.
 
@@ -62,6 +62,6 @@ The result is your flag, in the form <code>ANSH{...}</code>. To check it, compar
 </details>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anshgupta-security"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
-  <a href="https://github.com/anshgupta8381-jpg/Cybersecurity-Learning-Journey-"><img src="./assets/journey.svg" height="40" alt="Learning Journey"></a>
+  <a href="https://www.linkedin.com/in/anshgupta-security"><img src="./assets/linkedin-rack.svg" height="40" alt="LinkedIn"></a>&nbsp;
+  <a href="https://github.com/anshgupta8381-jpg/Cybersecurity-Learning-Journey-"><img src="./assets/journey-rack.svg" height="40" alt="Learning Journey"></a>
 </p>
