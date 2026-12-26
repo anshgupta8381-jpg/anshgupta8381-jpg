@@ -1,11 +1,11 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-watch.png">
-    <img src="./assets/night-watch.gif" width="100%" alt="Pixel art of a lighthouse sweeping its beam over a dark sea, with the name Ansh Gupta. A row of short and long lamps glows along the pier.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/server-room.png">
+    <img src="./assets/server-room.gif" width="100%" alt="Pixel art of a dark server room with blinking racks and one server flagged red, with the name Ansh Gupta. A row of short and long lights glows on the floor.">
   </picture>
 </p>
 
-I'm **Ansh Gupta**, an aspiring SOC analyst from Chandigarh, India. I build tools that detect threats and explain their decisions, and I train students in ethical hacking. There's a three-stage CTF hidden in this profile. Look at the lamps on the pier, then open the logbook.
+I'm **Ansh Gupta**, an aspiring SOC analyst from Chandigarh, India. I build tools that detect threats and explain their decisions, and I train students in ethical hacking. There's a three-stage CTF hidden in this profile. Look at the yellow lights on the floor, then open the logs.
 
 <p align="center">
   <a href="https://github.com/anshgupta8381-jpg/agentguard-testbed"><img src="./assets/agentguard.svg" width="32%" alt="AgentGuard, an LLM agent security testbed: 100 attacks, 10 defences"></a>
@@ -14,19 +14,19 @@ I'm **Ansh Gupta**, an aspiring SOC analyst from Chandigarh, India. I build tool
 </p>
 
 <details>
-<summary><img src="./assets/ctf.svg" width="92%" align="middle" alt="Night Watch, a three-stage CTF. Open the logbook."></summary>
+<summary><img src="./assets/ctf.svg" width="92%" align="middle" alt="Night Shift, a three-stage CTF. Open the logs."></summary>
 
-**NIGHT WATCH** &nbsp; One of the boats is not what it seems. Find it before sunrise.
+**NIGHT SHIFT** &nbsp; A server just turned red. Find out who did it before your shift ends.
 
-### 01 · The pier
+### 01 · The floor lights
 
-The lamps on the pier are a signal. A short lamp is a dot, a long lamp is a dash, and a wider gap starts a new letter. Read them left to right to get a four-letter word.
+The yellow lights on the floor are a signal. A short light is a dot, a long light is a dash, and a wider gap starts a new letter. Read them left to right to get a four-letter word.
 
-Lamp transcript &nbsp; <code>.--.</code> &nbsp; <code>---</code> &nbsp; <code>.-.</code> &nbsp; <code>-</code>
+Light transcript &nbsp; <code>.--.</code> &nbsp; <code>---</code> &nbsp; <code>.-.</code> &nbsp; <code>-</code>
 
-### 02 · The harbour log
+### 02 · The access log
 
-One host is scanning the harbour. The noisiest host is not always the guilty one. Find the scanner and keep the **last number** of its IP address.
+One host is scanning the network. The noisiest host is not always the guilty one. Find the scanner and keep the **last number** of its IP address.
 
 ```text
 22:01:07  SRC=10.0.4.12  DPT=443
