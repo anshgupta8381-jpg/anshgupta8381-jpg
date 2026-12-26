@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-I'm **Ansh Gupta**, an aspiring SOC analyst from Chandigarh, India. I build tools that detect threats and explain their decisions, and I train students in ethical hacking. There's a three-stage CTF hidden in this profile. Look at the yellow lights on the floor, then open the logs.
+I'm **Ansh Gupta**, an aspiring SOC analyst. I build tools that detect threats and explain their decisions, and I train students in ethical hacking. There's a three-stage CTF hidden in this profile. Look at the yellow lights on the floor, then open the logs.
 
 <p align="center">
   <a href="https://github.com/anshgupta8381-jpg/agentguard-testbed"><img src="./assets/agentguard-rack.svg" width="32%" alt="AgentGuard, an LLM agent security testbed: 100 attacks, 10 defences"></a>
