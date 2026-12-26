@@ -1,16 +1,67 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-watch.png">
+    <img src="./assets/night-watch.gif" width="100%" alt="Pixel art of a lighthouse sweeping its beam over a dark sea, with the name Ansh Gupta. A row of short and long lamps glows along the pier.">
+  </picture>
+</p>
 
-<!--
-**anshgupta8381-jpg/anshgupta8381-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Ansh Gupta**, an aspiring SOC analyst from Chandigarh, India. I build tools that detect threats and explain their decisions, and I train students in ethical hacking. There's a three-stage CTF hidden in this profile. Look at the lamps on the pier, then open the logbook.
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/anshgupta8381-jpg/agentguard-testbed"><img src="./assets/agentguard.svg" width="32%" alt="AgentGuard, an LLM agent security testbed: 100 attacks, 10 defences"></a>
+  <a href="https://github.com/anshgupta8381-jpg/Network-Intrusion-Detection-System"><img src="./assets/nids.svg" width="32%" alt="Network Intrusion Detection System: 94.72% accuracy on CICIDS2017, 2.8M+ flows"></a>
+  <a href="https://github.com/anshgupta8381-jpg/malware-xai"><img src="./assets/threatlens.svg" width="32%" alt="ThreatLens XAI, an explainable static malware classifier: 98.45% accuracy, 4 classes"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<details>
+<summary><img src="./assets/ctf.svg" width="92%" align="middle" alt="Night Watch, a three-stage CTF. Open the logbook."></summary>
+
+**NIGHT WATCH** &nbsp; One of the boats is not what it seems. Find it before sunrise.
+
+### 01 · The pier
+
+The lamps on the pier are a signal. A short lamp is a dot, a long lamp is a dash, and a wider gap starts a new letter. Read them left to right to get a four-letter word.
+
+Lamp transcript &nbsp; <code>.--.</code> &nbsp; <code>---</code> &nbsp; <code>.-.</code> &nbsp; <code>-</code>
+
+### 02 · The harbour log
+
+One host is scanning the harbour. The noisiest host is not always the guilty one. Find the scanner and keep the **last number** of its IP address.
+
+```text
+22:01:07  SRC=10.0.4.12  DPT=443
+22:01:09  SRC=10.0.4.31  DPT=53
+22:01:12  SRC=10.0.4.47  DPT=22
+22:01:15  SRC=10.0.4.12  DPT=443
+22:01:16  SRC=10.0.4.12  DPT=443
+22:01:21  SRC=10.0.4.47  DPT=80
+22:01:24  SRC=10.0.4.31  DPT=443
+22:01:28  SRC=10.0.4.12  DPT=443
+22:01:30  SRC=10.0.4.47  DPT=445
+22:01:33  SRC=10.0.4.12  DPT=80
+22:01:35  SRC=10.0.4.12  DPT=443
+22:01:39  SRC=10.0.4.47  DPT=3389
+22:01:42  SRC=10.0.4.31  DPT=53
+22:01:44  SRC=10.0.4.12  DPT=443
+```
+
+### 03 · The sealed message
+
+Join your word (in capitals) and your number, with no space. That is the key. XOR it with the bytes below, repeating the key as needed.
+
+```text
+11 01 01 1c 4f 43 38 2a 0d 38 55 5a 20 10 21 31 51 44 0f 2a 24 31 46 4e 0f 3c 31 35 5a 4a
+```
+
+The result is your flag, in the form <code>ANSH{...}</code>. To check it, compare its SHA-256 hash:
+
+```text
+791e087c5d55605841b71506c014b73d58e3ec4c2b72f024478ebdac241406b0
+```
+
+</details>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anshgupta-security"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
+  <a href="https://github.com/anshgupta8381-jpg/Cybersecurity-Learning-Journey-"><img src="./assets/journey.svg" height="40" alt="Learning Journey"></a>
+</p>
