@@ -5,13 +5,31 @@
   </picture>
 </p>
 
-I'm **Ansh Gupta**, an aspiring SOC analyst. I build tools that detect threats and explain their decisions, and I train students in ethical hacking. There's a three-stage CTF hidden in this profile. Look at the yellow lights on the floor, then open the logs.
+I'm **Ansh Gupta**, an aspiring SOC analyst. I build tools that detect threats and explain their decisions, and I train students in ethical hacking.
+
+**Open to SOC Analyst and Security Analyst internships.**
+
+### Featured projects
 
 <p align="center">
   <a href="https://github.com/anshgupta8381-jpg/agentguard-testbed"><img src="./assets/agentguard-rack.svg" width="32%" alt="AgentGuard, an LLM agent security testbed: 100 attacks, 10 defences"></a>
   <a href="https://github.com/anshgupta8381-jpg/Network-Intrusion-Detection-System"><img src="./assets/nids-rack.svg" width="32%" alt="Network Intrusion Detection System: 94.72% accuracy on CICIDS2017, 2.8M+ flows"></a>
   <a href="https://github.com/anshgupta8381-jpg/malware-xai"><img src="./assets/threatlens-rack.svg" width="32%" alt="ThreatLens XAI, an explainable static malware classifier: 98.45% accuracy, 4 classes"></a>
 </p>
+
+### Skills
+
+| Area | Tools and topics |
+| :-- | :-- |
+| **Security** | Intrusion detection, malware analysis, threat detection, ethical hacking |
+| **AI security** | Prompt injection testing, OWASP LLM and Agentic Top 10, RAG, MCP |
+| **Networking** | CCNA topics, TCP/IP, Wireshark, Nmap, PCAP analysis |
+| **Systems** | Red Hat Linux, Kali Linux, AWS |
+| **Programming and ML** | Python, SQL, C, C++, scikit-learn, XGBoost, SHAP |
+
+### Try the challenge
+
+A three-stage CTF is hidden in this profile. Look at the yellow lights on the floor of the banner, then open the logs.
 
 <details>
 <summary><img src="./assets/night-shift.svg" width="92%" align="middle" alt="Night Shift, a three-stage CTF. Open the logs."></summary>
